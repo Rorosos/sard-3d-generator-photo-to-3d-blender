@@ -46,3 +46,5 @@ Interface languages include English, Russian, Simplified Chinese, Hindi, Spanish
 ## Maintainer
 
 [Rorosos](https://github.com/Rorosos). See [third-party notices](./THIRD_PARTY_NOTICES.md) for model terms and demo attribution.
+
+Contact [rroossttiissllaavv@gmail.com](mailto:rroossttiissllaavv@gmail.com) for questions or feedback.
